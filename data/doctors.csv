@@ -1,0 +1,13 @@
+doctor_id,name,specialty,fee
+D100,Dr. Anjali Rao,General medicine,600
+D101,Dr. Vikram Sethi,Cardiology,1500
+D102,Dr. Farah Khan,Dermatology,900
+D103,Dr. Rohan Gupta,Orthopaedics,1200
+D104,Dr. Leela Nair,Paediatrics,800
+D105,Dr. Sameer Joshi,ENT,700
+D106,Dr. Kavita Menon,Gynaecology,1000
+D107,Dr. Arvind Pillai,Neurology,1600
+D108,Dr. Nisha Bhatt,Ophthalmology,800
+D109,Dr. Harish Reddy,Dentistry,500
+D110,Dr. Tara Das,Psychiatry,1300
+D111,Dr. Imran Qureshi,Physiotherapy,600
